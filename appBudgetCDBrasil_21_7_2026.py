@@ -161,7 +161,6 @@ class dialogHelp():
         allTabs = taskButtRedux + self.detailsButt + self.functButt
         tabsName = st.tabs(allTabs, width="stretch", default=None)
         dirVds = st.session_state[addKeys[2]]
-        st.write('dirVds', dirVds)
         if dirVds == 'allDirs': 
             pathVds = Path(dirVds)
             vdsFiles = [f.name for f in pathVds.iterdir()]
