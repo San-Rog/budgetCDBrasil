@@ -544,6 +544,7 @@ class acessories():
         codesYesStr = " ".join(codesYes)
         words = ["inexistente", "inválido", "sem", "errada", "não"]
         valCodes = [isCode, codeStr, codeCorrect]
+        st.write(valCodes)
         symbAdd = self.icons[0][0]
         for valCode in valCodes: 
             for word in words: 
