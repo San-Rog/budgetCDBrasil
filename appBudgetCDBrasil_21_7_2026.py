@@ -447,7 +447,7 @@ class acessories():
         self.icons = icons
         self.dictCode = {0: ["CNPJ/CPF inexistente", "CNPJ válido", "CPF válido", "CNPJ/CPF inválido"], 
                          1: ["sem formatação", "formatação certa", "formatação errada"], 
-                         2: ["não formatável"]}
+                         2: ["não formatável", "formatável"]}
         essents = [1, 3, 6, 7, 9, 10, 11, 12, 14, 15, 16, 17, 25, 26, 27, 29, 30, 32]
         for d, data in enumerate(dataDf):
             if d not in numCode:
@@ -516,7 +516,7 @@ class acessories():
             testOne = is_valid_cnpj(codeRe)
             testTwo = is_valid_cpf(codeRe)
             codeStr = self.dictCode[1][0]
-            codeCorrect = self.dictCode[2][0]
+            codeCorrect = self.dictCode[2][1]
             if testOne: 
                 isCode = self.dictCode[0][1]                
             else:
