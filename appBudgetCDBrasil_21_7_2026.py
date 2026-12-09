@@ -530,20 +530,19 @@ class acessories():
                     codeStr = self.dictCode[1][1]
                 else:
                     codeStr = self.dictCode[1][2]        
-                formatCnpjNew = format_cnpj(codeRe)
-                formatCpfNew = format_cpf(codeRe)
-                if formatCnpjNew is not None: 
-                    codeCorrect = f"({formatCnpjNew})"                        
-                else:
-                    if formatCpfNew is not None:
-                        codeCorrect = f"({formatCpfNew})"
-                    else:
-                        codeCorrect = self.dictCode[2][0]                   
+                #formatCnpjNew = format_cnpj(codeRe)
+                #formatCpfNew = format_cpf(codeRe)
+                #if formatCnpjNew is not None: 
+                #    codeCorrect = f"({formatCnpjNew})"                        
+                #else:
+                #    if formatCpfNew is not None:
+                #        codeCorrect = f"({formatCpfNew})"
+                #    else:
+                #        codeCorrect = self.dictCode[2][0]                   
         codesYes = self.dictCode[0][1:3] + self.dictCode[1][1:2]
         codesYesStr = " ".join(codesYes)
         words = ["inexistente", "inválido", "sem", "errada", "não"]
-        valCodes = [isCode, codeStr, codeCorrect]
-        st.write(valCodes)
+        valCodes = [isCode, codeStr]        
         symbAdd = self.icons[0][0]
         for valCode in valCodes: 
             for word in words: 
@@ -552,10 +551,10 @@ class acessories():
                     break
         if self.code.strip() == "":
             symbAdd = f"{self.icons[3][0]}{self.icons[2][0]}"
-            exprData = f"{isCode}; {codeStr}; {codeCorrect} {symbAdd}"
+            exprData = f"{isCode}; {codeStr}; {symbAdd}"
         else:
             symbAdd = f"{self.icons[3][0]}{symbAdd}"
-            exprData = f"{self.code}; {isCode}; {codeStr}; {codeCorrect} {symbAdd}"
+            exprData = f"{self.code}; {isCode}; {codeStr}; {symbAdd}"
         return exprData       
             
 class displayQuery():
