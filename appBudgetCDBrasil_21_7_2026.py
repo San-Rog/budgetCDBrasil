@@ -467,7 +467,7 @@ class acessories():
         self.defineCombs()
         return(self.dfComb, self.dfSymb) 
     
-    def (self):
+    def defineCombs(self):
         self.dictComb = {}
         self.dictSymb = {}
         symbols = [w[0] for w in self.icons.values()]
