@@ -513,7 +513,7 @@ class acessories():
             codeRe = re.sub(r'[^a-zA-Z0-9]', '', self.code)
             testOne = is_valid_cnpj(codeRe)
             testTwo = is_valid_cpf(codeRe)
-            codeStr = self.dictCode[1][0]           
+            codeStr = self.dictCode[1][2]           
             if testOne: 
                 isCode = self.dictCode[0][1]                
             else:
