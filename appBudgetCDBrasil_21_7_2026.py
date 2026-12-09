@@ -533,6 +533,8 @@ class acessories():
                     codeStr = self.dictCode[1][2]        
                 formatCnpjNew = format_cnpj(codeRe)
                 formatCpfNew = format_cpf(codeRe)
+                st.write(formatCnpjNew)
+                st.write(formatCpfNew)
                 if formatCnpjNew is not None: 
                     codeCorrect = f"({formatCnpjNew})"                        
                 else:
