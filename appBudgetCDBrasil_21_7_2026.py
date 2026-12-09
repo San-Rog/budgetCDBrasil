@@ -467,7 +467,7 @@ class acessories():
         self.defineCombs()
         return(self.dfComb, self.dfSymb) 
     
-    def defineCombs(self):
+    def (self):
         self.dictComb = {}
         self.dictSymb = {}
         symbols = [w[0] for w in self.icons.values()]
@@ -515,6 +515,7 @@ class acessories():
             codeRe = re.sub(r'[^a-zA-Z0-9]', '', self.code)
             testOne = is_valid_cnpj(codeRe)
             testTwo = is_valid_cpf(codeRe)
+            st.write(f"código original {self.code} e código regex {codeRe}") 
             codeStr = self.dictCode[1][0]
             codeCorrect = self.dictCode[2][1]
             if testOne: 
