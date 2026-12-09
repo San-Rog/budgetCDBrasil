@@ -515,7 +515,6 @@ class acessories():
             codeRe = re.sub(r'[^a-zA-Z0-9]', '', self.code)
             testOne = is_valid_cnpj(codeRe)
             testTwo = is_valid_cpf(codeRe)
-            st.write(f"código original {self.code} e código regex {codeRe}") 
             codeStr = self.dictCode[1][0]
             codeCorrect = self.dictCode[2][0]
             if testOne: 
@@ -533,15 +532,13 @@ class acessories():
                     codeStr = self.dictCode[1][2]        
                 formatCnpjNew = format_cnpj(codeRe)
                 formatCpfNew = format_cpf(codeRe)
-                st.write(formatCnpjNew)
-                st.write(formatCpfNew)
                 if formatCnpjNew is not None: 
                     codeCorrect = f"({formatCnpjNew})"                        
                 else:
                     if formatCpfNew is not None:
                         codeCorrect = f"({formatCpfNew})"
-                    #else:
-                        #codeCorrect = self.dictCode[2][0]                   
+                    else:
+                        codeCorrect = self.dictCode[2][0]                   
         codesYes = self.dictCode[0][1:3] + self.dictCode[1][1:2]
         codesYesStr = " ".join(codesYes)
         words = ["inexistente", "inválido", "sem", "errada", "não"]
