@@ -517,7 +517,7 @@ class acessories():
             testTwo = is_valid_cpf(codeRe)
             st.write(f"código original {self.code} e código regex {codeRe}") 
             codeStr = self.dictCode[1][0]
-            codeCorrect = self.dictCode[2][1]
+            #codeCorrect = self.dictCode[2][1]
             if testOne: 
                 isCode = self.dictCode[0][1]                
             else:
