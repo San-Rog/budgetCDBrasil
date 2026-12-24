@@ -1,0 +1,20 @@
+https://dadosabertos.camara.leg.br/swagger/api.html?tab=staticfile
+https://www.camara.leg.br/cotas/Ano-2008.json.zip &&& Ano-2008.json.zip &&& 24/12/2026, 08:30:14 &&& 24/12/2026,08:30:14 &&& 0.01MB
+https://www.camara.leg.br/cotas/Ano-2009.json.zip &&& Ano-2009.json.zip &&& 24/12/2026, 08:30:08 &&& 24/12/2026,08:30:14 &&& 8.14MB
+https://www.camara.leg.br/cotas/Ano-2010.json.zip &&& Ano-2010.json.zip &&& 24/12/2026, 08:29:54 &&& 24/12/2026,08:30:08 &&& 9.82MB
+https://www.camara.leg.br/cotas/Ano-2011.json.zip &&& Ano-2011.json.zip &&& 24/12/2026, 08:31:07 &&& 24/12/2026,08:31:13 &&& 11.23MB
+https://www.camara.leg.br/cotas/Ano-2012.json.zip &&& Ano-2012.json.zip &&& 24/12/2026, 08:29:29 &&& 24/12/2026,08:29:40 &&& 10.42MB
+https://www.camara.leg.br/cotas/Ano-2013.json.zip &&& Ano-2013.json.zip &&& 24/12/2026, 08:29:19 &&& 24/12/2026,08:29:29 &&& 13.01MB
+https://www.camara.leg.br/cotas/Ano-2014.json.zip &&& Ano-2014.json.zip &&& 24/12/2026, 08:29:02 &&& 24/12/2026,08:29:19 &&& 12.51MB
+https://www.camara.leg.br/cotas/Ano-2015.json.zip &&& Ano-2015.json.zip &&& 24/12/2026, 08:28:44 &&& 24/12/2026,08:29:02 &&& 15.34MB
+https://www.camara.leg.br/cotas/Ano-2016.json.zip &&& Ano-2016.json.zip &&& 24/12/2026, 08:30:45 &&& 24/12/2026,08:30:59 &&& 14.77MB
+https://www.camara.leg.br/cotas/Ano-2017.json.zip &&& Ano-2017.json.zip &&& 24/12/2026, 08:28:10 &&& 24/12/2026,08:28:28 &&& 14.34MB
+https://www.camara.leg.br/cotas/Ano-2018.json.zip &&& Ano-2018.json.zip &&& 24/12/2026, 08:27:57 &&& 24/12/2026,08:28:10 &&& 11.87MB
+https://www.camara.leg.br/cotas/Ano-2019.json.zip &&& Ano-2019.json.zip &&& 24/12/2026, 08:27:47 &&& 24/12/2026,08:27:57 &&& 11.99MB
+https://www.camara.leg.br/cotas/Ano-2020.json.zip &&& Ano-2020.json.zip &&& 24/12/2026, 08:27:44 &&& 24/12/2026,08:27:47 &&& 6.60MB
+https://www.camara.leg.br/cotas/Ano-2021.json.zip &&& Ano-2021.json.zip &&& 24/12/2026, 08:27:42 &&& 24/12/2026,08:27:44 &&& 8.03MB
+https://www.camara.leg.br/cotas/Ano-2022.json.zip &&& Ano-2022.json.zip &&& 24/12/2026, 08:27:30 &&& 24/12/2026,08:27:42 &&& 7.59MB
+https://www.camara.leg.br/cotas/Ano-2023.json.zip &&& Ano-2023.json.zip &&& 24/12/2026, 08:30:22 &&& 24/12/2026,08:30:24 &&& 8.65MB
+https://www.camara.leg.br/cotas/Ano-2024.json.zip &&& Ano-2024.json.zip &&& 24/12/2026, 08:27:05 &&& 24/12/2026,08:27:21 &&& 8.81MB
+https://www.camara.leg.br/cotas/Ano-2025.json.zip &&& Ano-2025.json.zip &&& 24/12/2026, 08:26:51 &&& 24/12/2026,08:27:05 &&& 8.63MB
+https://www.camara.leg.br/cotas/Ano-2026.json.zip &&& Ano-2026.json.zip &&& 24/12/2026, 08:26:43 &&& 24/12/2026,08:26:51 &&& 7.15MB
